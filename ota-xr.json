@@ -1,24 +1,24 @@
 {
-  "version": "2.19.6",
-  "versionCode": 94,
+  "version": "2.19.7",
+  "versionCode": 95,
   "channel": "standard",
-  "notes": "【更新】\n• 日常维护与稳定性改进\n• 移除已泄露的 eMudhra 中间证书",
-  "notes_en_US": "【Updates】\n• Routine maintenance and stability improvements\n• Removed leaked eMudhra intermediate certificates",
-  "notes_ja_JP": "【更新】\n• 日常のメンテナンスと安定性の改善\n• 漏洩した eMudhra 中間証明書を削除しました",
-  "notes_ko_KR": "【업데이트】\n• 일상적인 유지보수와 안정성 개선\n• 유출된 eMudhra 중간 인증서를 제거했습니다",
-  "notes_ru_RU": "【Обновления】\n• Плановое обслуживание и улучшения стабильности\n• Удалены утёкшие промежуточные сертификаты eMudhra",
-  "notes_zh_TW": "【更新】\n• 日常維護與穩定性改進\n• 移除已洩露的 eMudhra 中繼證書",
-  "publishedAt": "2026-11-19T09:54:49+08:00",
+  "notes": "【新功能】\n• 适配 PICO OS 6 自由调节窗口大小，支持自由调整窗口宽高",
+  "notes_en_US": "【New】\n• Added support for free window resizing on PICO OS 6, allowing window width and height to be adjusted freely",
+  "notes_ja_JP": "【新機能】\n• PICO OS 6 での自由なウィンドウサイズ調整に対応し、ウィンドウの幅と高さを自由に調整できるようになりました",
+  "notes_ko_KR": "【새 기능】\n• PICO OS 6의 자유로운 창 크기 조절을 지원하여 창 너비와 높이를 자유롭게 조절할 수 있습니다",
+  "notes_ru_RU": "【Новое】\n• Добавлена поддержка свободного изменения размера окна в PICO OS 6 с возможностью произвольно настраивать ширину и высоту окна",
+  "notes_zh_TW": "【新功能】\n• 適配 PICO OS 6 自由調節視窗大小，支援自由調整視窗寬高",
+  "publishedAt": "2026-12-10T01:26:57+08:00",
   "apks": {
     "arm64-v8a": {
-      "file": "apks/VComic_v2.19.6-arm64-v8a-standard-withXr-release.apk",
-      "size": 16247468,
-      "sha256": "69acd26ededfd6d07a07bb0a25f0293dc1fecca76f8d86fa9ea90eb576caa09a"
+      "file": "apks/VComic_v2.19.7-arm64-v8a-standard-withXr-release.apk",
+      "size": 16247744,
+      "sha256": "b735ff168fa261bfc40a3ad9204afc90c88c7e87b07f897463ad62ca96ee015a"
     },
     "x86_64": {
-      "file": "apks/VComic_v2.19.6-x86_64-standard-withXr-release.apk",
-      "size": 16879231,
-      "sha256": "a6efc468663d50da7c9cc5c985afc8044a2356274b2f1553ff9895f0f9645a8a"
+      "file": "apks/VComic_v2.19.7-x86_64-standard-withXr-release.apk",
+      "size": 16879507,
+      "sha256": "a36e4b89afa310268af87b1eeb65d95c23d7b74229c69c655f05e75841a86fd2"
     }
   }
 }
