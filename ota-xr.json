@@ -1,24 +1,24 @@
 {
-  "version": "2.19.7",
-  "versionCode": 95,
+  "version": "2.19.8",
+  "versionCode": 96,
   "channel": "standard",
-  "notes": "【新功能】\n• 适配 PICO OS 6 自由调节窗口大小，支持自由调整窗口宽高",
-  "notes_en_US": "【New】\n• Added support for free window resizing on PICO OS 6, allowing window width and height to be adjusted freely",
-  "notes_ja_JP": "【新機能】\n• PICO OS 6 での自由なウィンドウサイズ調整に対応し、ウィンドウの幅と高さを自由に調整できるようになりました",
-  "notes_ko_KR": "【새 기능】\n• PICO OS 6의 자유로운 창 크기 조절을 지원하여 창 너비와 높이를 자유롭게 조절할 수 있습니다",
-  "notes_ru_RU": "【Новое】\n• Добавлена поддержка свободного изменения размера окна в PICO OS 6 с возможностью произвольно настраивать ширину и высоту окна",
-  "notes_zh_TW": "【新功能】\n• 適配 PICO OS 6 自由調節視窗大小，支援自由調整視窗寬高",
-  "publishedAt": "2026-12-10T01:26:57+08:00",
+  "notes": "【修复】\n• 修复自动标签筛选无法正确匹配游戏 CG、画师 CG 和图集等类型的问题。\n• 修复从漫画详情页返回时直接跳出当前收藏夹的问题，现在会返回原收藏夹并保留列表滚动位置。",
+  "notes_en_US": "【Fixes】\n• Fixed automatic tag filtering for categories such as Game CG, Artist CG, and Image Set.\n• Going back from a comic’s details now returns you to the same favorites folder and keeps your scroll position.",
+  "notes_ja_JP": "【不具合修正】\n• タグの自動絞り込みで、ゲームCG、作家CG、画像集などの種類が正しく判定されない問題を修正しました。\n• 漫画の詳細画面から戻ると、お気に入りフォルダの一覧まで戻ってしまう問題を修正しました。開いていたフォルダの元のスクロール位置に戻るようになりました。",
+  "notes_ko_KR": "【오류 수정】\n• 자동 태그 필터가 게임 CG, 작가 CG, 이미지 모음 등의 유형을 올바르게 인식하지 못하는 문제를 수정했습니다.\n• 만화 상세 화면에서 뒤로 가면 즐겨찾기 폴더 목록까지 돌아가던 문제를 수정했습니다. 이제 열어 둔 폴더로 돌아가며 스크롤 위치도 유지됩니다.",
+  "notes_ru_RU": "【Исправления】\n• Исправлена автоматическая фильтрация по тегам для таких категорий, как игровая графика (Game CG), работы художников (Artist CG) и подборки изображений (Image Set).\n• При возврате со страницы комикса теперь открывается та же папка избранного, а позиция прокрутки списка сохраняется.",
+  "notes_zh_TW": "【修正】\n• 修正自動標籤篩選無法正確比對遊戲 CG、繪師 CG 和圖集等類型的問題。\n• 修正從漫畫詳情頁返回時會直接離開目前收藏夾的問題。現在會回到原本的收藏夾，並保留清單的捲動位置。",
+  "publishedAt": "2026-12-19T13:23:16+08:00",
   "apks": {
     "arm64-v8a": {
-      "file": "apks/VComic_v2.19.7-arm64-v8a-standard-withXr-release.apk",
+      "file": "apks/VComic_v2.19.8-arm64-v8a-standard-withXr-release.apk",
       "size": 16247744,
-      "sha256": "b735ff168fa261bfc40a3ad9204afc90c88c7e87b07f897463ad62ca96ee015a"
+      "sha256": "f8caaf0192a44fd2d05d524c6620b433a25e1c08cf98a7175a2f6a87e0bbffe8"
     },
     "x86_64": {
-      "file": "apks/VComic_v2.19.7-x86_64-standard-withXr-release.apk",
+      "file": "apks/VComic_v2.19.8-x86_64-standard-withXr-release.apk",
       "size": 16879507,
-      "sha256": "a36e4b89afa310268af87b1eeb65d95c23d7b74229c69c655f05e75841a86fd2"
+      "sha256": "5e5799c6012d839efe351cd5bf57298e5eac57ce7ee910373e0241d6b4b79b2c"
     }
   }
 }
