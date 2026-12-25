@@ -1,24 +1,24 @@
 {
-  "version": "2.19.9",
-  "versionCode": 97,
+  "version": "2.19.10",
+  "versionCode": 98,
   "channel": "standard",
-  "notes": "【优化】\n• 优化漫画下载的稳定性和失败重试机制\n• 优化图片加载及缓存管理\n• 更新底层组件，提升应用稳定性与兼容性\n\n【修复】\n• 修复自动清理图片缓存时可能导致应用闪退的问题\n• 修复部分数据备份或恢复失败后仍提示成功的问题\n• 修复部分情况下下载失败可能影响已有图片文件的问题",
-  "notes_en_US": "【Improvements】\n• Made comic downloads more reliable and improved retries after failed downloads\n• Improved image loading and cache management\n• Updated core components for better stability and compatibility\n\n【Fixes】\n• Fixed a crash that could occur during automatic image cache cleanup\n• Fixed an issue where some failed backups or restores were reported as successful\n• Fixed an issue where failed downloads could affect existing image files",
-  "notes_ja_JP": "【改善】\n• マンガのダウンロードをより安定させ、失敗時の再試行の仕組みを改善しました\n• 画像の読み込みとキャッシュ管理を改善しました\n• 基盤コンポーネントを更新し、アプリの安定性と互換性を向上させました\n\n【修正】\n• 画像キャッシュの自動整理中にアプリが強制終了することがある問題を修正しました\n• データのバックアップや復元に失敗しても成功と表示されることがある問題を修正しました\n• ダウンロードの失敗が既存の画像ファイルに影響することがある問題を修正しました",
-  "notes_ko_KR": "【개선】\n• 만화 다운로드의 안정성을 높이고 실패 시 재시도 방식을 개선했습니다\n• 이미지 로딩과 캐시 관리를 개선했습니다\n• 핵심 구성 요소를 업데이트해 앱의 안정성과 호환성을 높였습니다\n\n【수정】\n• 이미지 캐시를 자동으로 정리할 때 앱이 갑자기 종료될 수 있는 문제를 수정했습니다\n• 데이터 백업이나 복원에 실패해도 성공으로 표시되는 경우를 수정했습니다\n• 다운로드 실패가 기존 이미지 파일에 영향을 줄 수 있는 문제를 수정했습니다",
-  "notes_ru_RU": "【Улучшения】\n• Загрузка комиксов стала стабильнее, улучшен механизм повторных попыток при сбоях\n• Улучшены загрузка изображений и управление кешем\n• Обновлены основные компоненты для повышения стабильности и совместимости приложения\n\n【Исправления】\n• Исправлен сбой приложения при автоматической очистке кеша изображений\n• Исправлена ошибка, из-за которой при сбое резервного копирования или восстановления данных иногда отображалось сообщение об успехе\n• Исправлена ошибка, из-за которой неудачная загрузка могла затронуть уже сохранённые файлы изображений",
-  "notes_zh_TW": "【改善】\n• 提升漫畫下載的穩定性，改善下載失敗後的重試機制\n• 改善圖片載入與快取管理\n• 更新底層元件，提升應用程式的穩定性與相容性\n\n【修正】\n• 修正自動清理圖片快取時可能導致應用程式閃退的問題\n• 修正資料備份或還原失敗時，有時仍會顯示成功的問題\n• 修正下載失敗時可能影響現有圖片檔案的問題",
-  "publishedAt": "2026-12-22T18:44:14+08:00",
+  "notes": "【修复】\n• 修复部分用户在搜索框输入数字时闪退的问题\n• 修复部分情况下漫画源重复安装、重复加载的问题\n• 修复连续更新漫画源时可能闪退的问题\n• 修复备份恢复失败后可能残留漫画源的问题\n\n【优化】\n• 自动处理已存在的重复漫画源，保留原有账号和配置\n• 提升漫画源安装、更新及备份恢复的稳定性",
+  "notes_en_US": "【Fixes】\n• Fixed a crash some users experienced when typing numbers in the search box.\n• Fixed an issue that could cause the same comic source to be installed or loaded more than once.\n• Fixed a crash that could occur when updating comic sources in quick succession.\n• Fixed an issue that could leave comic sources behind after a failed backup restore.\n\n【Improvements】\n• The app now handles duplicate comic sources automatically while keeping your accounts and settings.\n• Installing and updating comic sources and restoring backups are now more reliable.",
+  "notes_ja_JP": "【修正】\n• 一部の環境で検索欄に数字を入力するとアプリが落ちる問題を修正しました。\n• 同じ漫画ソースが重複してインストールされたり、読み込まれたりすることがある問題を修正しました。\n• 漫画ソースを続けて更新するとアプリが落ちることがある問題を修正しました。\n• バックアップの復元に失敗した後に漫画ソースが残ることがある問題を修正しました。\n\n【改善】\n• アカウントと設定を保持したまま、重複している漫画ソースを自動で整理するようになりました。\n• 漫画ソースのインストールや更新、バックアップの復元時の安定性を向上させました。",
+  "notes_ko_KR": "【오류 수정】\n• 일부 사용자가 검색창에 숫자를 입력할 때 앱이 갑자기 종료되는 문제를 수정했습니다.\n• 같은 만화 소스가 중복으로 설치되거나 불러와지는 문제를 수정했습니다.\n• 만화 소스를 연이어 업데이트할 때 앱이 갑자기 종료될 수 있는 문제를 수정했습니다.\n• 백업 복원에 실패한 뒤 만화 소스가 남을 수 있는 문제를 수정했습니다.\n\n【개선】\n• 기존 계정과 설정을 유지하면서 중복된 만화 소스를 자동으로 정리합니다.\n• 만화 소스 설치 및 업데이트와 백업 복원의 안정성을 높였습니다.",
+  "notes_ru_RU": "【Исправления】\n• Устранён сбой, который возникал у некоторых пользователей при вводе цифр в строку поиска.\n• Исправлена ошибка, из-за которой один и тот же источник комиксов мог устанавливаться или загружаться несколько раз.\n• Устранён сбой, который мог возникнуть при нескольких обновлениях источников комиксов подряд.\n• Исправлена ошибка, из-за которой после неудачного восстановления из резервной копии могли оставаться источники комиксов.\n\n【Улучшения】\n• Приложение автоматически устраняет дубликаты источников комиксов, сохраняя учётные записи и настройки.\n• Установка и обновление источников комиксов, а также восстановление из резервных копий стали надёжнее.",
+  "notes_zh_TW": "【修正】\n• 修正部分使用者在搜尋框輸入數字時會閃退的問題\n• 修正某些情況下漫畫源會重複安裝或載入的問題\n• 修正連續更新漫畫源時可能閃退的問題\n• 修正備份還原失敗後可能殘留漫畫源的問題\n\n【最佳化】\n• 自動處理現有的重複漫畫源，保留原有帳號和設定\n• 提升安裝、更新漫畫源及還原備份時的穩定性",
+  "publishedAt": "2026-12-25T11:15:26+08:00",
   "apks": {
     "arm64-v8a": {
-      "file": "apks/VComic_v2.19.9-arm64-v8a-standard-release.apk",
-      "size": 6774472,
-      "sha256": "915e7a1881efeade44df6a19d3a2e97c59bd6fac2f2ae9d3b8cf77b27ebda037"
+      "file": "apks/VComic_v2.19.10-arm64-v8a-standard-release.apk",
+      "size": 6807244,
+      "sha256": "ea941a7340675d0c16cb13cd525c9b8059d28890e678ca6daa94da1675e00733"
     },
     "x86_64": {
-      "file": "apks/VComic_v2.19.9-x86_64-standard-release.apk",
-      "size": 6865578,
-      "sha256": "284b264df58636da26e1e42bf1261ba69a4b7d25585f152f9423be3226e7d329"
+      "file": "apks/VComic_v2.19.10-x86_64-standard-release.apk",
+      "size": 6898350,
+      "sha256": "96781e46fade742b429c1589c5ed9d2cafcfc49cc6a7d821c77757455e2eaaf7"
     }
   }
 }
